@@ -32,4 +32,5 @@ else:
     print("can not divide by 0")
 def cube(a):
     return a**3
-
+def minimum(a,b):
+    return min(a,b)
