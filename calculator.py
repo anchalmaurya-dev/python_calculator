@@ -7,6 +7,7 @@ print("2.subtraction(-)")
 print("3.multiply(*)")
 print("4.division(/)")
 print("5.power(**)")
+print("6.module(%)")
 
 choice=input("enter your choice")
 if choice =="1":
@@ -24,7 +25,9 @@ elif choice =="4":
 elif choice =="5":
     result=num1**num2 
     print("result:",result)
-
+elif choice =="6":
+    result=num1%num2
+    print("result:",result)
 else:
     print("can not divide by 0")
 
