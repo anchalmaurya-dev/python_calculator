@@ -30,5 +30,6 @@ elif choice =="6":
     print("result:",result)
 else:
     print("can not divide by 0")
-
+def cube(a):
+    return a**3
 
